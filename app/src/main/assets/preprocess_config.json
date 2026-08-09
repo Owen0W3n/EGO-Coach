@@ -1,0 +1,25 @@
+{
+  "color_space": "RGB",
+  "input_dtype": "fp32",
+  "input_layout": "NCHW",
+  "input_shape": [
+    1,
+    3,
+    384,
+    384
+  ],
+  "resize_short_side": 384,
+  "center_crop": 384,
+  "normalize_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalize_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "video_inference_frames": 16,
+  "video_probability_aggregation": "mean_softmax_over_frames"
+}
