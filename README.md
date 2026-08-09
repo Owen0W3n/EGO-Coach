@@ -2,7 +2,6 @@
 
 EGO Coach is an offline-first Android fitness coaching prototype developed as a final-year project. It combines on-device exercise recognition, MediaPipe pose analysis, deterministic coaching rules, repetition counting, uploaded-video analysis, offline voice guidance, and a daily workout checklist in one Kotlin and Jetpack Compose application.
 
-> **Academic prototype:** EGO Coach is not a medical device, an injury-prevention system, or a replacement for a qualified trainer. Exercise carefully and stop if you experience pain or discomfort.
 
 ## Download and install
 
